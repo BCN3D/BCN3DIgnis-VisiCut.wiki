@@ -2,6 +2,18 @@
 
 Para información sobre qué es el DPI, lea la [introducción a grabado](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser#grabar). El DPI se puede cambiar para cortar o marcar pero en la gran mayoría de los casos no es necesario.
 
+Para cambiar el DPI de un grabado siga estas instrucciones:
+
+1, Después de seleccionar `engrave everything` para el mapping, haz clic en el botón de configuración.
+
+![](http://gdurl.com/T0pl)
+
+1, El valor predeterminado de VisiCut es 200. Selecciona el valor nuevo deseado del menú desplegable y guarda el cambio.
+
+![](http://gdurl.com/aTNo)
+
+![](http://gdurl.com/cyVV)
+
 
 
 
