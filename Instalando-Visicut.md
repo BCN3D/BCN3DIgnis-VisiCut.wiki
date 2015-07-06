@@ -18,5 +18,10 @@ _Para poder utilizar la Ignis, es necesario descargar e instalar nuestra versió
 
 ![](http://gdurl.com/Pbhq)
 
-4, 
+4, Al abrirse VisiCut, asegura tener conexión al Internet y  escoger `BCN3D IGNIS` del menú desplegable.
 
+![](http://gdurl.com/0VoK)
+
+5, Si todo funciona bien, debería ver esto al fin.
+
+![](http://gdurl.com/o-2z)
