@@ -22,8 +22,32 @@ Es simplemente un cuadrado que permite hacer cortes de prueba rápidamente.
 
 _Saber si cambiar el poder o la velocidad no es obvio pero ayuda mucho mirar la superficie del material._
 
+Un corte ideal debería dejar un angulo recto en la superficie sin quemar los bordes. En general quieres hacer un corte perfecto lo más rápido posible, por lo cual es preferible subir la velocidad antes de bajar el poder.
+
+![](http://gdurl.com/eKFM)
+
+Una vista por el lado se vería como un rectángulo perfecto.
+
+![](http://gdurl.com/rAH3)
+
+Si el láser ha pasado con demasiado poder produce un angulo en la superficie donde ha quemado más que en el fondo del material. Además quemará los bordes.
+
 ![](http://gdurl.com/Ar4Y)
+
+![](http://gdurl.com/uTyi)
+
+En este caso, deberías bajar el poder.
+
+Si no tiene suficiente poder el láser, se quedará el fondo sin cortar.
 
 ![](http://gdurl.com/fi9P)
 
-![](http://gdurl.com/eKFM)
+![](http://gdurl.com/Nnuj)
+
+En este caso, deberías subir el poder.
+
+También es posible tener los dos problemas, donde produces el angulo en la superficie pero no cortas el material enteramente.
+
+![](http://gdurl.com/PqXL)
+
+Aquí, deberías bajar la potencia y la velocidad para llegar a un corte perfecto.
