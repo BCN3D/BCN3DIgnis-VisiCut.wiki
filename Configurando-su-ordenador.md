@@ -6,4 +6,23 @@ _Antes de usar la Ignis, es necesario hacer la configuración de red correcta pa
 
 ![](http://gdurl.com/zWKP)
 
-2,
+2, Abra la opción de `Cambiar configuración del adaptador` y luego haz clic derecho en la `Conexión de área local`. Selecciona `Propiedades`.
+
+![](http://gdurl.com/4lMy)
+
+![](http://gdurl.com/4c-Z)
+
+3, En la próxima ventana, haz clic en `Protocolo de Internet versión 4 (TCP/IPv4)` y después en `Propiedades`.
+
+![](http://gdurl.com/zkL0)
+
+![](http://gdurl.com/VJ1d)
+
+4, En esta ventana, selecciona `Usar la siguiente dirección IP:` y entra la información que aparece abajo.
+
+![](http://gdurl.com/zf5U)
+
+![](http://gdurl.com/zf5U)
+
+5, Acepta los cambios y ya esta configurado su ordenador!
+
