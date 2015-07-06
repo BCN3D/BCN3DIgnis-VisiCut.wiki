@@ -82,6 +82,10 @@ Si la opción de `Use outline` está marcada, cámbiala y luego oprima `Save`.
 
 ![](http://gdurl.com/jgDE)
 
+Por fin, el archivo se debería ver así:
+
+![](http://gdurl.com/FBly)
+
 ###Usando la Ignis
 
 1, Por último, manda el archivo para ser cortado, marcado o grabado a la Ignis haciendo clic en el botón de `Execute`.
