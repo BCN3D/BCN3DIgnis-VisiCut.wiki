@@ -53,3 +53,9 @@ El mapping determina cuales partes del archivo son cortadas, marcadas o grabadas
 `Map by single property...`
 
 `Advanced mapping...`
+
+###Usando la Ignis
+
+1. Por último, manda el archivo para ser cortado, marcado o grabado a la Ignis haciendo clic en el botón de `Execute`.
+
+![](http://gdurl.com/ZZc2)
