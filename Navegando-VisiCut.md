@@ -48,11 +48,19 @@ El mapping determina cuales partes del archivo son cortadas, marcadas o grabadas
 
 `One profile for everything`
 
+La opción más sencilla, escoge entre cortar, marcar, o grabar y lo aplica a todo el archivo.
+
 `Saved mapping`
+
+Estas opciones son mappings avanzados que se han guardado en VisiCut. Un ejemplo puede ser cortar azul, grabar negro y marcar rojo. Para crear uno nuevo, usa `Advanced mapping...` o `Map by single property...` y para borrar, lea [Edit Default Mappings...](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraci%C3%B3nes#edit-default-mappings).
 
 `Map by single property...`
 
+Genera un mapping a basa de características del archivo como color o geometría. Nota que no todo tipo de archivo funciona con esta opción (para más información haz clic [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)).
+
 `Advanced mapping...`
+
+Genera un mapping a base de capas en el archivo.
 
 ###Usando la Ignis
 
