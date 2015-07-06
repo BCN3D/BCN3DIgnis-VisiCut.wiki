@@ -2,6 +2,15 @@ _Aquí se explica que formatos de archivo son compatible con VisiCut, para el pr
 
 VisiCut puede abrir estos tipos de archivos:
 
+Archivo | Cortar | Marcar | Grabar
+:--- | :---: | :---: | :---:
+SVG, Parametric SVG | X | X | X
+PNG, JPEG, BMP |  |  | X
+DXF | X | X | 
+EPS | X | X | X
+PLF | X | X | X
+
+
 ![](http://gdurl.com/TP5x)
 
 ###SVG, Parametric SVG (imágenes vectoriales)
