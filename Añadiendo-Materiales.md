@@ -22,7 +22,7 @@ Una vez el material es creado, VisiCut lo escoge como el material con que se est
 
 ![](http://gdurl.com/9ole)
 
-Como no hay forma de saber la mejor combinación de poder y velocidad para un material nuevo, necesitas correr varias pruebas jugando con estos valores hasta que la encuentres.
+Como no hay forma de saber la mejor combinación de poder y velocidad para un material nuevo, necesitas correr varias pruebas jugando con estos valores hasta que la encuentres. [Aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido) encontrarás sugerencias de como conseguir la combinación.
 
 5, Cuando tengas estos valores, guardalos para uso en el futuro con el botón a la derecha en el fondo.
 
