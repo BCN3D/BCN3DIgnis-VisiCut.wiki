@@ -10,9 +10,6 @@ DXF | X | X |
 EPS | X | X | X
 PLF | X | X | X
 
-
-![](http://gdurl.com/TP5x)
-
 ###SVG, Parametric SVG (imágenes vectoriales)
 
 Puedes cortar, grabar y marcar.
