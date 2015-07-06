@@ -13,7 +13,6 @@ Para una explicación básica de las funciones de una máquina de corte con lase
 * [Añadiendo materiales](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales)
 * [Configuraciónes](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraci%C3%B3nes)
 
-
 ###Referencia
 * [Archivos compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)
 * [Como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido)
