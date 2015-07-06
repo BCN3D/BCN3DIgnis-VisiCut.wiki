@@ -37,4 +37,4 @@ Convierte una imagen en un mapa de bits y la graba en la superficie.
 
 ![](http://gdurl.com/WaQe)
 
-Si subes el DPI (puntos por pulgada) puedes aumentar la resolución pero alargas el tiempo de trabajo.
+El DPI, o puntos por pulgadas (dots per inch), determina la resolución de la imagen que se corta, marca o graba. Cuando se corta o marca el valor original de VisiCut es 500, mientras con grabados es 200. Cambiando estos números, además de cambiar la resolución, cambia la potencia y la velocidad necesaria. Esto se debe al láser estar disparando una cantidad diferente de puntos y calentando el material diferentemente. En general, si subes el DPI debes bajar el poder pero la cantidad no siempre es exacta u obvia. Si subes el DPI (puntos por pulgada) puedes aumentar la resolución pero alargas el tiempo de trabajo.
