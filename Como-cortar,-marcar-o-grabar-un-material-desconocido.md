@@ -51,3 +51,11 @@ También es posible tener los dos problemas, donde produces el angulo en la supe
 ![](http://gdurl.com/PqXL)
 
 Aquí, deberías bajar la potencia y la velocidad para llegar a un corte perfecto.
+
+4, Cambia los valores de acuerdo a los resultados de las pruebas y guarda la configuración.
+
+![](http://gdurl.com/nzff)
+
+![](http://gdurl.com/M4d2)
+
+5, Haz clic en `Execute` y prueba las configuraciones nuevas hasta llegar a una combinación ideal.
