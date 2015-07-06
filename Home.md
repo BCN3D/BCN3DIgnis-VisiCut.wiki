@@ -8,8 +8,7 @@ Para una explicación básica de las funciones de una máquina de corte con lase
 * [Instalando VisiCut (EMPIEZA AQUÍ)](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
 * [Configurando su ordenador](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configurando-su-ordenador)
 
-
-
+###Referencia
 * [Navegando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Navegando-Visicut)
 * [Archivos compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)
 * [Configuración](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraci%C3%B3n)
