@@ -1,4 +1,4 @@
-_Esta página es una introducción a las funciones básicas de VisiCut._
+_Esta página es una introducción a las funciones básicas de VisiCut. Para su instalación y configuración, lea [Instalando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)._
 
 Cuando abres VisiCut esto es lo primero que se ve.
 
@@ -61,6 +61,26 @@ Genera un mapping a basa de características del archivo como color o geometría
 `Advanced mapping...`
 
 Genera un mapping a base de capas en el archivo.
+
+4, Verifica la vista previa del mapping generada en el área de trabajo. Es posible que VisiCut no lea su archivo correctamente y produzca algún error.
+
+Cuando VisiCut abre algunos archivos SVG para cortar, puede que detecte solo el perímetro del dibujo y no los detalles de adentro. Causa que al tratar de cortar o marcar un dibujo como este:
+
+![](http://gdurl.com/blVh)
+
+Se vea así:
+
+![](http://gdurl.com/XOb5)
+
+Para arreglar esto, haz clic en el botón de configuración de mapping.
+
+![](http://gdurl.com/Xz9S)
+
+Si la opción de `Use outline` está marcada, cámbiala y luego oprima `Save`.
+
+![](http://gdurl.com/Xb1P)
+
+![](http://gdurl.com/jgDE)
 
 ###Usando la Ignis
 
