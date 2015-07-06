@@ -8,7 +8,7 @@ Para cambiar el DPI de un grabado siga estas instrucciones:
 
 ![](http://gdurl.com/T0pl)
 
-1, El valor predeterminado de VisiCut es 200. Selecciona el valor nuevo deseado del menú desplegable y guarda el cambio.
+2, El valor predeterminado de VisiCut es 200. Selecciona el valor nuevo deseado del menú desplegable y guarda el cambio.
 
 ![](http://gdurl.com/aTNo)
 
