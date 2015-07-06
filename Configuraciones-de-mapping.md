@@ -1,3 +1,7 @@
+###DPI
+
+El DPI, o puntos por pulgadas (dots per inch), determina la resolución de la imagen que se corta, marca o graba.
+
 ###Error detectando interior de un dibujo
 
 Cuando VisiCut abre algunos archivos SVG para cortar, puede que detecte solo el perímetro del dibujo y no los detalles de adentro. Causa que al tratar de cortar o marcar un dibujo como este:
