@@ -6,7 +6,7 @@ Cuando abres VisiCut esto es lo primero que se ve.
 
 ###Escogiendo un archivo y tipo de material
 
-1, Navega a `File<Open...` y escoge cualquier archivo compatible con VisiCut (discutido [aquí](https://github.com/diegohuyke/BCN3DCut/wiki/Abriendo-Archivos-en-Visicut)). También puedes importar varios archivos a la vez y ahorrar tiempo.
+1, Navega a `File<Open...` y escoge cualquier archivo compatible con VisiCut (discutido [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)). También puedes importar varios archivos a la vez y ahorrar tiempo.
 
 2, En la esquina derecha superior, selecciona el material que estas usando junto a el espesor (en mm).
 
