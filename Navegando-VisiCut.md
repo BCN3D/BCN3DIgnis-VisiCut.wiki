@@ -32,7 +32,7 @@ Escogiendo el material y el espesor correcto cambia los valores de poder y veloc
 
 ![](http://gdurl.com/AK-7)
 
-La IGNIS está programada con la esquina de arriba a la izquierda como el cero , o `Reference Point`, **esta opción no la cambies.**
+La Ignis está programada con la esquina de arriba a la izquierda como el cero , o `Reference Point`, **esta opción no la cambies.**
 
 ###Mapping
 
