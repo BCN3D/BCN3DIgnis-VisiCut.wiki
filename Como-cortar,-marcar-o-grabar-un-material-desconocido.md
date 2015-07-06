@@ -44,7 +44,7 @@ Si no tiene suficiente poder el láser, se quedará el fondo sin cortar.
 
 ![](http://gdurl.com/Nnuj)
 
-En este caso, deberías subir el poder.
+En este caso, deberías subir el poder o bajar la velocidad.
 
 También es posible tener los dos problemas, donde produces el angulo en la superficie pero no cortas el material enteramente.
 
