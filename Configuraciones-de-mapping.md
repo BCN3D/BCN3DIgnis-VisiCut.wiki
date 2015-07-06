@@ -1,6 +1,10 @@
 ###DPI
 
-El DPI, o puntos por pulgadas (dots per inch), determina la resolución de la imagen que se corta, marca o graba.
+Para información sobre qué es el DPI, lea la [introducción a grabado](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser#grabar). El DPI se puede cambiar para cortar o marcar pero en la gran mayoría de los casos no es necesario.
+
+
+
+
 
 ###Error detectando interior de un dibujo
 
