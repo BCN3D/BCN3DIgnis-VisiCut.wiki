@@ -22,7 +22,6 @@ _Antes de usar la Ignis, es necesario hacer la configuración de red correcta pa
 
 ![](http://gdurl.com/zf5U)
 
-![](http://gdurl.com/zf5U)
+![](http://gdurl.com/yut7)
 
 5, Acepta los cambios y ya esta configurado su ordenador!
-
