@@ -1,1 +1,5 @@
 _Cuando uses la Ignis, es posible que las configuraciones de cortar, marcar o grabar guardadas para algún material no funcionen correctamente.  Igual puede que quieras añadir un material o un grosor que [no esta en la biblioteca de materiales](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-materiales). Para esto será necesario jugar con los valores de poder y velocidad hasta encontrar una combinación que funcione. No hay ninguna forma sencilla de hallar estos valores pero aquí encontrarás un procedimiento básico con sugerencias para ayudar._
+
+El corte ideal debería ser rápido sin quemar la plancha del material demasiado, pero al menos un poco de quemaduras es imposible evitar.
+
+1. Luego de [haber creado el listado del material nuevo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales) en VisiCut, navega a la pestaña de 
