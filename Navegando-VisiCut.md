@@ -52,7 +52,7 @@ La opción más sencilla, escoge entre cortar, marcar, o grabar y lo aplica a to
 
 `Saved mapping`
 
-Estas opciones son mappings avanzados que se han guardado en VisiCut. Un ejemplo puede ser cortar azul, grabar negro y marcar rojo. Para crear uno nuevo, usa `Advanced mapping...` o `Map by single property...` y para borrar, lea [Edit Default Mappings...](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraci%C3%B3nes#edit-default-mappings).
+Estas opciones son mappings avanzados que se han guardado en VisiCut. Un ejemplo puede ser cortar azul, grabar negro y marcar rojo. Para crear uno nuevo, usa `Advanced mapping...` o `Map by single property...` y para borrar, lea [Edit Default Mappings...](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones#edit-default-mappings).
 
 `Map by single property...`
 
