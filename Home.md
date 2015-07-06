@@ -11,7 +11,7 @@ Para una explicación básica de las funciones de una máquina de corte con lase
 ###Usando VisiCut
 * [Navegando](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Navegando-Visicut)
 * [Añadiendo materiales](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales)
-* [Configuraciónes](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraci%C3%B3n)
+* [Configuraciónes](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraci%C3%B3nes)
 
 
 ###Referencia
