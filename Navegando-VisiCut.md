@@ -8,7 +8,7 @@ Cuando abres VisiCut esto es lo primero que se ve.
 
 1. Navega a `File<Open...` y escoge cualquier archivo compatible con VisiCut (discutido [aquí](https://github.com/diegohuyke/BCN3DCut/wiki/Abriendo-Archivos-en-Visicut)). También puedes importar varios archivos a la vez y ahorrar tiempo.
 
-1. En la esquina derecha superior, selecciona el material que estas usando junto a el espesor (en mm).
+1, En la esquina derecha superior, selecciona el material que estas usando junto a el espesor (en mm).
 
 ![](http://gdurl.com/s650)
 
@@ -18,9 +18,9 @@ Escogiendo el material y el espesor correcto cambia los valores de poder y veloc
 
 ###Cambiando la posición, ángulo y tamaño de la imagen
 
-1. Haz clic en la imagen para cambiar la posición y un clic adicional para cambiar el angulo.
+1, Haz clic en la imagen para cambiar la posición y un clic adicional para cambiar el angulo.
 
-1. Arrastra desde las esquinas o los lados para cambiar el tamaño.
+2, Arrastra desde las esquinas o los lados para cambiar el tamaño.
 
 ![](http://gdurl.com/dJid)
 
@@ -38,9 +38,9 @@ La IGNIS está programada con la esquina de arriba a la izquierda como el cero ,
 
 El mapping determina cuales partes del archivo son cortadas, marcadas o grabadas.
 
-1. Haz clic en el archivo para escoger su mapping.
+1, Haz clic en el archivo para escoger su mapping.
 
-2. Abre la pestaña de `Mapping` y el menú desplegable con todas las opciones disponible. 
+2, Abre la pestaña de `Mapping` y el menú desplegable con todas las opciones disponible. 
 
 ![](http://gdurl.com/Whwp)
 
@@ -56,6 +56,8 @@ El mapping determina cuales partes del archivo son cortadas, marcadas o grabadas
 
 ###Usando la Ignis
 
-1. Por último, manda el archivo para ser cortado, marcado o grabado a la Ignis haciendo clic en el botón de `Execute`.
+1, Por último, manda el archivo para ser cortado, marcado o grabado a la Ignis haciendo clic en el botón de `Execute`.
 
 ![](http://gdurl.com/ZZc2)
+
+2, Ahora el archivo debería estar cargado en la Ignis, oprima el joystick para empezarlo y ya está!
