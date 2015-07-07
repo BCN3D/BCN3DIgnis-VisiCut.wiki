@@ -7,12 +7,15 @@ Para una explicación básica de las funciones de una máquina de corte con lase
 ###Configurando su ordenador (EMPIEZA AQUÍ)
 * [Instalando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
 * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)
+* [Instalando Lasercut Path (opcional)](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#instalando-lasercut-path)
 
 ###Usando VisiCut
 * [Navegando](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Navegando-Visicut)
 * [Añadiendo materiales](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales)
 * [Configuraciones de mapping](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones-de-mapping)
 * [Configuraciones](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones)
+* [Programas compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles)
+* [Usando Inkscape con VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#usando-lasercut-path)
 
 ###Referencia
 * [Introducción a corte con láser](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser)
