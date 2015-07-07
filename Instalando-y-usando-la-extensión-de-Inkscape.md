@@ -18,6 +18,8 @@ Es posible que no puedas encontrar la carpeta si esta oculta, así que deberías
 
 4, Mueve los archivos del paso (2) a la carpeta nueva.
 
+![](http://gdurl.com/43l5)
+
 5, Abre Inkscape y ya debería estar `Lasercut Path` entre las extensiones.
 
 ###Usando Lasercut Path
