@@ -1,1 +1,1 @@
-temp
+_Usando múltiples capas en VisiCut permite distinguir diferentes partes de un archivo para diferentes tipos de mapping. Aprende a instalar y usar Inkscape [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)._
