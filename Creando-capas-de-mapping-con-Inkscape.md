@@ -1,1 +1,31 @@
 _Usando múltiples capas en VisiCut permite distinguir partes de un archivo para diferentes tipos de mapping. Aprende a instalar y usar Inkscape [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)._
+
+1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba esta la lista de capas en el documento.
+
+![](http://gdurl.com/dROH)
+
+![](http://gdurl.com/7BE6)
+
+2, Puedes cambiar el nombre de la capa haciendo doble clic en el nombre.
+
+![](http://gdurl.com/lq99)
+
+![](http://gdurl.com/5CA6)
+
+Cambia el nombre a uno fácil de organizar para el mapping luego.
+
+3, En la barra de menús, selecciona `Capa<Añadir capa...` y crea más capas para los diferentes tipos de mapping.
+
+![](http://gdurl.com/PmwH)
+
+![](http://gdurl.com/xLiL)
+
+![](http://gdurl.com/gyO8)
+
+4, Selecciona la capa apropiada para cada mapping y dibuja ahí. Por ejemplo si quieres cortar un circulo, primero selecciona la capa de `Cortar` y después dibuja el circulo.  Para grabar un rectángulo, selecciona la capa de `Grabar`.
+
+![](http://gdurl.com/SjPs)
+
+5, Exporta el trabajo a VisiCut usando la extensión de Lasercut Path. Si no sabes hacer esto, lee [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape).
+
+6, 
