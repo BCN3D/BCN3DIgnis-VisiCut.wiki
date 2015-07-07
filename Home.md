@@ -14,10 +14,10 @@ Para una explicación básica de las funciones de una máquina de corte con lase
 * [Añadiendo materiales](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales)
 * [Configuraciones de mapping](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones-de-mapping)
 * [Configuraciones](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones)
-* [Programas compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles)
 * [Usando Inkscape con VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#usando-lasercut-path)
 
 ###Referencia
 * [Introducción a corte con láser](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser)
 * [Archivos compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)
+* [Programas compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles)
 * [Como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido)
