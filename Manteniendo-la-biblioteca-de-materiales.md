@@ -1,0 +1,1 @@
+Todas las configuraciones para los materiales que están guardados en VisiCut se almacenan en un archivo de formato `.vcsettings`. Este archivo se puede exportar de VisiCut para compartir con otros ordenadores. 
