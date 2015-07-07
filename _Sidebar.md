@@ -1,4 +1,4 @@
-[Inicio](https://github.com/BCN3D/BCN3D-VisiCut/wiki)
+#[Inicio](https://github.com/BCN3D/BCN3D-VisiCut/wiki)
 
 ###Configurando su ordenador
 * [Instalando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
