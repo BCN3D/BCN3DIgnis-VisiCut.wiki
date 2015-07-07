@@ -13,7 +13,7 @@ Inkscape | X | X | X
 
 ###SVG, Parametric SVG (imágenes vectoriales)
 
-Puedes cortar, grabar y marcar.
+Puedes cortar, marcar y grabar.
 
 Usando SVG usualmente produce los mejores resultados porque utiliza más detalle en trazados.
 
@@ -39,18 +39,18 @@ También se puede grabar pero estás limitado a grabar las líneas del archivo c
 
 ###EPS (Postscript)
 
-Puedes cortar, grabar y marcar.
+Puedes cortar, marcar y grabar.
 
 Idéntico a archivos SVG en como VisiCut los abre.  Puedes hacer cualquier función de la láser y hasta dividir funciones a base de color.
 
 ###PLF (Portable Laser File, generado por VisiCut)
 
-Puedes cortar, grabar y marcar.
+Puedes cortar, marcar y grabar.
 
 Para producir un archivo PLF (Portable Laser File) guarda tu trabajo de VisiCut en `File<Save As...`. Este tipo de archivo está diseñado para trabajar solo con VisiCut pero lleva el beneficio de que guarda el tamaño y la posición del corte/grabado/marcado exactamente como se ve en el programa.
 
 ###Inkscape (extensión)
 
-Puedes cortar, grabar y marcar.
+Puedes cortar, marcar y grabar.
 
 Para más información, lea [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) o [como crear capas de mapping con Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape).
