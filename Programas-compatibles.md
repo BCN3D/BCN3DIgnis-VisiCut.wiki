@@ -10,4 +10,6 @@ Además permite guardar archivos en SVG, EPS, DXF y cualquier otro formato compa
 
 ###Illustrator
 
-[Illustrator](http://www.adobe.com/es/products/illustrator.html) puede guardar archivos en todos los formatos compatible con VisiCut.
+[Illustrator](http://www.adobe.com/es/products/illustrator.html) puede guardar archivos en todos los formatos compatible con VisiCut. Tiene más funciones, pero no es open source.
+
+![](http://gdurl.com/TTt9)
