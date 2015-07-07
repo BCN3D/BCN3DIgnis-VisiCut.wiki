@@ -2,7 +2,7 @@ _El propósito de tener una biblioteca de materiales en VisiCut es guardar las c
 
 Si el material o el grosor que vas a cortar, grabar o marcar no esta en la biblioteca más actualizada de BCN3DCut, deberías añadirlo.
 
-1. Haz clic en el botón de `+` a la derecha del menú desplegable de materiales.
+1, Haz clic en el botón de `+` a la derecha del menú desplegable de materiales.
 
 ![](http://gdurl.com/ok7d)
 
