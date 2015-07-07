@@ -44,7 +44,14 @@ Cambia el nombre a uno fácil de organizar para el mapping luego.
 
 ![](http://gdurl.com/Qo1f)
 
-9, Repite esto con las otras dos capas hasta que se vea así.
+9, En el menú desplegable bajo `Profile`, selecciona la opción correcta para la capa. Por ejemplo, en la capa de `Cortar`, selecciona `Cut`.
+
+![](http://gdurl.com/HPEV)
+
+10, Repite esto con las otras dos capas hasta que se vea así.
 
 ![](http://gdurl.com/dzo6)
 
+11, Guarda el mapping con el botón de abajo a la derecha y en el futuro estará junto a los otros `Saved mapping`.
+
+![](http://gdurl.com/gAge)
