@@ -1,0 +1,11 @@
+Cualquier programa capaz de guardar sus archivos en [algún formato compatible](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles) funciona con VisiCut. Sin embargo, hay algunos programas recomendados que tienen beneficios sobre otros.
+
+###Inkscape
+
+[Este programa](https://inkscape.org/es/) gratis y open source funciona para dibujar gráficos vectoriales y es considerado entre los mejores para esto. Incluso la extensión de `Lasercut Path` permite cargar archivos directamente desde el programa a VisiCut. Se recomienda usar esta extensión sobre cualquier otro formato porque brinca el paso de exportación.
+
+Además permite guardar archivos en SVG, EPS, DXF y cualquier otro formato compatible con VisiCut.
+
+###Illustrator
+
+[Illustrator](http://www.adobe.com/es/products/illustrator.html) puede guardar archivos en todos los formatos compatible con VisiCut.
