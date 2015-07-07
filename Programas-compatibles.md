@@ -6,6 +6,7 @@ Cualquier programa capaz de guardar sus archivos en [algún formato compatible](
 
 Además permite guardar archivos en SVG, EPS, DXF y cualquier otro formato compatible con VisiCut.
 
+![](http://gdurl.com/SjWZ)
 
 ###Illustrator
 
