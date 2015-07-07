@@ -10,7 +10,7 @@ _La extensión de [Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Program
 
 3, En su navegador de archivos de Windows, busque la dirección
 
-`C:\Users\reprap\AppData\Roaming\inkscape\extensions`
+`C:\Users\reprap\AppData\Roaming\inkscape\extensions`.
 
 Es posible que no puedas encontrar la carpeta si esta oculta, así que deberías copiar y pegar la dirección de arriba directamente en la barra de direcciones.
 
