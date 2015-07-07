@@ -9,6 +9,7 @@ PNG, JPEG, BMP |  |  | X
 DXF | X | X | 
 EPS | X | X | X
 PLF | X | X | X
+Inkscape | X | X | X
 
 ###SVG, Parametric SVG (imágenes vectoriales)
 
@@ -47,3 +48,9 @@ Idéntico a archivos SVG en como VisiCut los abre.  Puedes hacer cualquier funci
 Puedes cortar, grabar y marcar.
 
 Para producir un archivo PLF (Portable Laser File) guarda tu trabajo de VisiCut en `File<Save As...`. Este tipo de archivo está diseñado para trabajar solo con VisiCut pero lleva el beneficio de que guarda el tamaño y la posición del corte/grabado/marcado exactamente como se ve en el programa.
+
+###Inkscape (extensión)
+
+Puedes cortar, grabar y marcar.
+
+Para más información, lea [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) o [como crear capas de mapping con Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape).
