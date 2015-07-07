@@ -22,4 +22,20 @@ Es posible que no puedas encontrar la carpeta si esta oculta, así que deberías
 
 ###Usando Lasercut Path
 
+1, En Inkscape, abre o dibuja alguna imagen que deseas cortar, marcar o grabar.
 
+![](http://gdurl.com/SjWZ)
+
+2, En la barra de menús, seleccione `Extensiones<Lasercut Path<Add to VisiCut`.
+
+![](http://gdurl.com/Y_mx)
+
+![](http://gdurl.com/KIpr)
+
+3, Ahora espera un segundo y pronto abre el mismo archivo en VisiCut.
+
+![](http://gdurl.com/RbdW)
+
+![](http://gdurl.com/qBHt)
+
+4, Ya está!
