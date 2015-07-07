@@ -2,7 +2,7 @@ _Cuando uses la Ignis, es posible que las configuraciones de cortar, marcar o gr
 
 El corte ideal debería ser rápido sin quemar la plancha del material demasiado, pero al menos un poco de quemaduras es imposible evitar.
 
-1. Luego de [haber creado el listado del material nuevo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales) en VisiCut, asegura abrir algún archivo con el mapping apropiado que sirva de prueba.  Para esto, el archivo de ejemplo `block.svg` funciona bien.
+1, Luego de [haber creado el listado del material nuevo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales) en VisiCut, asegura abrir algún archivo con el mapping apropiado que sirva de prueba.  Para esto, el archivo de ejemplo `block.svg` funciona bien.
 
 ![](http://gdurl.com/80dQ)
 
