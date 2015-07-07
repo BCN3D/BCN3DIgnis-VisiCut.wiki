@@ -1,3 +1,5 @@
+[Home](https://github.com/BCN3D/BCN3D-VisiCut/wiki)
+
 ###Configurando su ordenador (EMPIEZA AQUÍ)
 * [Instalando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
 * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)
@@ -9,6 +11,7 @@
 * [Configuraciones de mapping](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones-de-mapping)
 * [Configuraciones](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones)
 * [Usando Inkscape con VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#usando-lasercut-path)
+* [Creando capas de mapping con Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape)
 
 ###Referencia
 * [Introducción a corte con láser](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser)
