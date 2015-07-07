@@ -14,7 +14,9 @@ Cuando abres VisiCut esto es lo primero que se ve.
 
 ![](http://gdurl.com/t24F)
 
-Escogiendo el material y el espesor correcto cambia los valores de poder y velocidad a los que están guardado en su configuración de VisiCut. Si el material o el grosor que quieres usar no está en la biblioteca, lea [como añadir un material](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-materiales). Si las configuraciones que estan guardadas en VisiCut no funcionan bien, aprenda [como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido).
+Escogiendo el material y el espesor correcto cambia los valores de poder y velocidad a los que están guardado en su configuración de VisiCut.
+
+Si el material o el grosor que quieres usar no está en la biblioteca, lea [como añadir un material](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-materiales). Si las configuraciones que estan guardadas en VisiCut no funcionan bien, aprenda [como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido).
 
 ###Cambiando la posición, ángulo y tamaño de la imagen
 
