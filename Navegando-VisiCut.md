@@ -62,7 +62,7 @@ Genera un mapping a basa de características del archivo como color o geometría
 
 `Advanced mapping...`
 
-Genera un mapping a base de capas en el archivo.
+Genera un mapping a base de capas en el archivo. Hay más información [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape).
 
 4, Verifica la vista previa del mapping generada en el área de trabajo. Es posible que VisiCut no lea su archivo correctamente y produzca algún error. Para arreglar esto, puede cambiar las [configuraciones de mapping](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones-de-mapping).
 
