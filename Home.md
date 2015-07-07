@@ -4,6 +4,8 @@ Esta versión de VisiCut está modificada para trabajar con una Ignis, diseñada
 
 Para una explicación básica de las funciones de una máquina de corte con laser, lea la [introducción](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser).
 
+También puedes buscar más información en el [wiki oficial de VisiCut](https://github.com/t-oster/VisiCut/wiki).
+
 ###Configurando su ordenador (EMPIEZA AQUÍ)
 * [Instalando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
 * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)
