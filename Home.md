@@ -1,4 +1,4 @@
-# Bienvenidos al wiki de BCN3DCut!
+# Bienvenidos al wiki de VisiCut-BCN3D!
 
 Esta versión de VisiCut está modificada para trabajar con una IGNIS, diseñada por BCN3D TECHNOLOGIES. [Aquí](http://www.bcn3dtechnologies.com/es/catalog/bcn3d-ignis) hay más información.
 
