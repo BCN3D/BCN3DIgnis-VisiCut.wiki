@@ -1,8 +1,29 @@
-Descarga y usa estas plantillas para siempre tener un área de trabajo en su [programa de dibujo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles) idéntico al área de trabajo de la Ignis. En adición, las plantillas ya tienen tres capas definidas: cortar, marcar y grabar. Si usas el mapping avanzado discutido [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape) en conjunto con estas plantillas puedes hacer el flujo de trabajo mucho más rápido.
+Descarga y usa estas plantillas para siempre tener un área de trabajo en su [programa de dibujo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles) idéntico al área de trabajo de la Ignis. En adición, las plantillas ya tienen tres capas definidas: cortar, marcar y grabar. Si usas el mapping avanzado discutido [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape) en conjunto con estas plantillas puedes hacer el flujo de trabajo mucho más rápido. Nota que estas plantillas son especificas para cada programa, **no se pueden intercambiar**.
 
 [Plantilla de Inkscape (.svg)](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip)
 
 [Plantilla de Illustrator (.ait)](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla-Illustrator.zip)
 
+Para usar ambos de estas plantillas, simple abre cada una con el programa designado.
 
-También puedes escoger estas plantillas para 
+También puedes escoger estas plantillas para ser la plantillas predeterminada en cada uno de los programas.
+
+###Inkscape
+
+
+
+###Illustrator
+
+1, [Descarga](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla-Illustrator.zip) la plantilla de VisiCut para Illustrator.
+
+2, En la barra de menús, escoge `Archivo<Nuevo de plantilla...`.
+
+3, Copia y pega el archivo que acabas de descargar a la carpeta de plantillas.
+
+![](http://gdurl.com/kjGQ)
+
+![](http://gdurl.com/rKwg)
+
+4, Haz clic en el botón de `Nuevo` y abrirás un documento nuevo usando la plantilla.
+
+Opcional, también puedes entrar esta dirección: `C:\Program Files\Adobe\Adobe Illustrator CC 2014\Cool Extras\es_ES\Plantillas`en la barra de direcciones de su navegador de archivos para encontrar la carpeta de plantillas.
