@@ -8,6 +8,7 @@ Madera (5 mm) | X | X | X
 Metacrilato (3 mm) | X | X | X
 Papel | X | X | 
 
+Para una lista completa y actualizada, haz clic [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/%C2%BFQu%C3%A9-materiales-se-pueden-cortar,-marcar-o-grabar%3F).
 ##Cortar
 
 El láser sigue un trazado de lineas vectorial y traspasa por completo el material. Abajo hay piezas de un cubo que han sido cortadas y luego ensambladas.
