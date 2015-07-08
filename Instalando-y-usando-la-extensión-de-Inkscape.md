@@ -12,7 +12,7 @@ _La extensión de [Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Program
 
 `C:\Users\reprap\AppData\Roaming\inkscape\extensions`.
 
-Es posible que no puedas encontrar la carpeta si esta oculta, así que deberías copiar y pegar la dirección de arriba directamente en la barra de direcciones.
+Es posible que no puedas encontrar la carpeta si está oculta, así que deberías copiar y pegar la dirección de arriba directamente en la barra de direcciones.
 
 ![](http://gdurl.com/GXmu)
 
