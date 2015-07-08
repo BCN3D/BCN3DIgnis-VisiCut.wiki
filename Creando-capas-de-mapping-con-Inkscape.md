@@ -28,7 +28,7 @@ Cambia el nombre a uno fácil de organizar para el mapping luego.
 
 ![](http://gdurl.com/SjPs)
 
-5, Exporta el trabajo a VisiCut usando la extensión de Lasercut Path. Si no sabes hacer esto, lee [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape).
+5, Exporta el trabajo a VisiCut usando la extensión de Lasercut Path. Si no sabes hacer esto, lee [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) o sencillamente guarda su trabajo en formato .svg y ábrelo en VisiCut manualmente.
 
 6, Ahora, nos cambiamos a VisiCut y deberías ver esto.
 
