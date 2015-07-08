@@ -14,7 +14,7 @@ Para cambiar el DPI de un grabado siga estas instrucciones:
 
 ![](http://gdurl.com/cyVV)
 
-3, Ya esta listo el archivo para mandar a la Ignis.  En VisiCut se puede ver la diferencia de resolución en la vista previa.
+3, Ya esta listo el archivo para mandar a la Ignis.  En VisiCut se puede ver la diferencia de resolución en la vista previa pero no es tan clara. En realidad, la diferencia es mucho más obvia.
 
 200:
 
