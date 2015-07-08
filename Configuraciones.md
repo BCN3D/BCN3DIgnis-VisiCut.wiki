@@ -10,7 +10,7 @@ Usa esto para cargar configuraciones de materiales para la láser que estés usa
 
 ###Download Recommended Settings...
 
-Para descargar las configuraciones más actualizadas de la Ignis. Después de seleccionar esta opción, asegura escoger `BCN3D IGNIS` del menú desplegable.
+Para descargar las configuraciones más actualizadas de la Ignis. Después de seleccionar esta opción, asegura escoger `BCN3D IGNIS` del menú desplegable. Este proceso se puede hacer múltiples veces para actualizar la biblioteca con la biblioteca de BCN3D. Sin embargo es importante notar que borra todas la configuraciones adicionales que ya están guardadas en su ordenador.
 
 ![](http://gdurl.com/0VoK)
 
