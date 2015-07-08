@@ -26,4 +26,6 @@ _Para poder utilizar la Ignis, es necesario descargar e instalar nuestra versió
 
 ![](http://gdurl.com/o-2z)
 
+Nota el rectangulo verde abajo diciendo que las configuraciones se pudieron descargar correctamente.
+
 _Antes de poder usar su ordenador con la Ignis, [arregla las configuraciones de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)._
