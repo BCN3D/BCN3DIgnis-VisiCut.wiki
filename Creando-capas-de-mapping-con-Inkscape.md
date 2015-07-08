@@ -2,6 +2,10 @@ _Usando múltiples capas en VisiCut permite distinguir partes de un archivo para
 
 _En los pasos (1)-(4) creas un archivo con capas listas para funcionar en VisiCut. También puedes [descargar la plantilla .svg](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip) y brincar estos pasos._
 
+_Los pasos (7)-(11) muestran como crear un mapping avanzado que lee las capas del archivo. [La versión más actualizada](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Manteniendo-la-biblioteca-de-materiales#actualizando-la-biblioteca) de configuraciones ya contiene este mapping. Si usas los mismos nombres de capa o la plantilla, no tienes que seguir estos pásos y puedes solo seleccionar la opción de `Grabar, marcar y cortar por capas` bajo `Saved mapping` en el menú desplegable._
+
+![](http://gdurl.com/AQdi)
+
 1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba está la lista de capas en el documento.
 
 ![](http://gdurl.com/dROH)
