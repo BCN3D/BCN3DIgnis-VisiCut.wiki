@@ -1,4 +1,4 @@
-_El propósito de tener una biblioteca de materiales en VisiCut es guardar las configuraciones de poder y velocidad apropiada. Por ejemplo, VisiCut puede recordar que para cortar madera de 5mm se debería usar un poder de 20 y velocidad 2. Para instrucciones en como encontrar los mejores valores, lea [Como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido)._
+_El propósito de tener una biblioteca de materiales en VisiCut es guardar las configuraciones de poder y velocidad apropiada. Por ejemplo, VisiCut puede recordar que para cortar madera de 5mm se debería usar un poder de 20 y velocidad 2. Esta página muestra como añadir materiales a la biblioteca dentro de VisiCut, para instrucciones en como encontrar los mejores valores, lea [Como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido)._
 
 Si el material o el grosor que vas a cortar, grabar o marcar no esta en la biblioteca más actualizada de BCN3DCut, deberías añadirlo.
 
