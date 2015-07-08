@@ -1,6 +1,6 @@
 #[Inicio](https://github.com/BCN3D/BCN3D-VisiCut/wiki)
 
-###Configurando su ordenador
+###Configurando su ordenador (EMPIEZA AQUÍ)
 * [Instalando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
 * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)
 * [Instalando la extensión de Inkscape (opcional)](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#instalando-lasercut-path)
@@ -18,3 +18,4 @@
 * [Archivos compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)
 * [Programas compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles)
 * [Como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido)
+* [Plantillas de Inkscape e Illustrator](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator)
