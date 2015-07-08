@@ -1,6 +1,6 @@
 _Usando múltiples capas en VisiCut permite distinguir partes de un archivo para diferentes tipos de mapping. Aprende a instalar y usar Inkscape [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)._
 
-1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba esta la lista de capas en el documento.
+1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba está la lista de capas en el documento.
 
 ![](http://gdurl.com/dROH)
 
