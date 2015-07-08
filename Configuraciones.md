@@ -20,7 +20,7 @@ Guarda las configuraciones de su ordenador en formato .vcsettings para compartir
 
 ###Edit Default Mappings...
 
-Funciona solo para borrar mappings avanzados que se hayan creado anteriormente.
+Funciona solo para borrar mappings avanzados que se hayan creado anteriormente. Un ejemplo de como crear un mapping se puede encontrar [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape).
 
 ###Manage Laserprofiles...
 
