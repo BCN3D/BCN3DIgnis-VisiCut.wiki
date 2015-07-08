@@ -6,7 +6,9 @@ _Los pasos (7)-(11) muestran como crear un mapping avanzado que lee las capas de
 
 ![](http://gdurl.com/AQdi)
 
-1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba está la lista de capas en el documento.
+1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba está la lista de capas en el documento. Si no aparece, oprima el botón de mostrar capas en la barra de la derecha. Se ve así: ![](http://gdurl.com/xbjC).
+
+![](http://gdurl.com/Fvo3)
 
 ![](http://gdurl.com/dROH)
 
