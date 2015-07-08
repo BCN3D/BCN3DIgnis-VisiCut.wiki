@@ -14,7 +14,7 @@ También puedes escoger estas plantillas para ser la plantillas predeterminada e
 
 2, En la barra de menús, escoge `Archivo<Guardar como...`.
 
-3, Guarda el archivo en la dirección `C:\Users\(NOMBRE-DE-USUARIO)\AppData\Roaming\inkscape\templates`.
+3, Guarda el archivo en la dirección `C:\Users\(NOMBRE-DE-USUARIO)\AppData\Roaming\inkscape\templates`. Asegura que el nombre sea default y el formato .svg.
 
 4, En el futuro, cuando abres Inkscape el documento nuevo se crea con esta plantilla.
 
