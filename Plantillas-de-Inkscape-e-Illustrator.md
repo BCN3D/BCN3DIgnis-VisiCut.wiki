@@ -10,7 +10,13 @@ También puedes escoger estas plantillas para ser la plantillas predeterminada e
 
 ###Inkscape
 
+1, [Descarga](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip) la plantilla de y abre el archivo en Inkscape.
 
+2, En la barra de menús, escoge `Archivo<Guardar como...`.
+
+3, Guarda el archivo en la dirección `C:\Users\(NOMBRE-DE-USUARIO)\AppData\Roaming\inkscape\templates`.
+
+4, En el futuro, cuando abres Inkscape el documento nuevo se crea con esta plantilla.
 
 ###Illustrator
 
