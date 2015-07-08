@@ -61,3 +61,5 @@ Cambia el nombre a uno fácil de organizar para el mapping luego.
 11, Guarda el mapping con el botón de abajo a la derecha y en el futuro estará junto a los otros `Saved mapping`.
 
 ![](http://gdurl.com/gAge)
+
+12, Ya está listo para enviar a la Ignis, ejecuta el archivo!
