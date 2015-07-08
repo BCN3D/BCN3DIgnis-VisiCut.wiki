@@ -16,7 +16,7 @@ Para descargar las configuraciones más actualizadas de la Ignis. Después de se
 
 ###Export Settings...
 
-Guarda las configuraciones guardadas en su ordenador para compartir con otros ordenadores que usan VisiCut.
+Guarda las configuraciones de su ordenador para compartir con otros ordenadores que usan VisiCut.
 
 ###Edit Default Mappings...
 
