@@ -24,3 +24,4 @@ También puedes buscar más información en el [wiki oficial de VisiCut](https:/
 * [Archivos compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)
 * [Programas compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles)
 * [Como cortar, marcar o grabar un material desconocido](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Como-cortar,-marcar-o-grabar-un-material-desconocido)
+* [Plantillas de Inkscape e Illustrator](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator)
