@@ -24,4 +24,4 @@ _Antes de usar la Ignis, es necesario hacer la configuración de red correcta pa
 
 ![](http://gdurl.com/yut7)
 
-5, Acepta los cambios y ya esta configurado su ordenador! Ahora, aprende a [navegar VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Navegando-VisiCut).
+5, Acepta los cambios y ya esta configurado su ordenador! Ahora, aprende a [navegar VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Navegando-VisiCut) o encuentra un [programa compatible](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles) para acompañarlo.
