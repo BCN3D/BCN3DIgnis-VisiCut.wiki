@@ -1,6 +1,6 @@
 _Usando múltiples capas en VisiCut permite distinguir partes de un archivo para diferentes tipos de mapping. Aprende a instalar y usar Inkscape [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape). El proceso es idéntico en Illustrator, menos el beneficio de usar la extensión de Lasercut Path._
 
-_En los pasos (1)-(4) creas un archivo con capas listas para trabajar con VisiCut. También puedes [descargar la plantilla .svg](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip) y brincar estos pasos._
+_En los pasos (1)-(4) creas un archivo con capas listas para funcionar en VisiCut. También puedes [descargar la plantilla .svg](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip) y brincar estos pasos._
 
 1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba está la lista de capas en el documento.
 
