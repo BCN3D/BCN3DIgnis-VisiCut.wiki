@@ -1,6 +1,6 @@
 Aquí están todos los enlaces para descargar los programas, extensiones y todo lo demás.
 
-[Instalador de VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/blob/master/VisicutBCN3D%20Installer.exe?raw=true)
+[Instalador de VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/blob/master/VisiCut-BCN3D-1.7.exe?raw=true)
 
 ###Configuraciones
 
