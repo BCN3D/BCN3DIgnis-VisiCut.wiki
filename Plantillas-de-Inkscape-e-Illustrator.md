@@ -2,7 +2,7 @@ Descarga y usa estas plantillas para siempre tener un área de trabajo en su [pr
 
 [Plantilla de Inkscape (.svg)](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip)
 
-[Plantilla de Illustrator (.ait)](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla-Illustrator.zip)
+[Plantilla de Illustrator (.ait)](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Illustrator.zip)
 
 Para usar ambos de estas plantillas, simple abre cada una con el programa designado.
 
@@ -20,7 +20,7 @@ También puedes escoger estas plantillas para ser la plantillas predeterminada e
 
 ###Illustrator
 
-1, [Descarga](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla-Illustrator.zip) la plantilla de VisiCut para Illustrator.
+1, [Descarga](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Illustrator.zip) la plantilla de VisiCut para Illustrator.
 
 2, En la barra de menús, escoge `Archivo<Nuevo de plantilla...`.
 
