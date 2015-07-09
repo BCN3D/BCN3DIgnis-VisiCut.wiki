@@ -16,7 +16,7 @@ Aquí están todos los enlaces para descargar los programas, extensiones y todo 
 
 [Lasercut Path (extensión de Inkscape)](https://github.com/BCN3D/BCN3D-VisiCut/archive/Lasercut-Path.zip)
 
-[Platilla de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip)
+[Plantilla de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip)
 
 [Plantilla de Illustrator](https://github.com/BCN3D/BCN3D-VisiCut/blob/Plantilla-Illustrator/plantilla_visicut.ait?raw=true)
 
