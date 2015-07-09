@@ -32,7 +32,7 @@ También puedes escoger estas plantillas para ser la plantillas predeterminada e
 
 4, Haz clic en el botón de `Nuevo` y abrirás un documento nuevo usando la plantilla.
 
-Opcional, también puedes entrar esta dirección: `C:\Program Files\Adobe\Adobe Illustrator CC 2014\Cool Extras\es_ES\Plantillas`en la barra de direcciones de su explorador de archivos para encontrar la carpeta de plantillas.
+Opcional, también puedes entrar esta dirección: `C:\Program Files\Adobe\Adobe Illustrator CC 2014\Cool Extras\es_ES\Plantillas`en la barra de direcciones de su explorador de Windoes para encontrar la carpeta de plantillas.
 
 5, En el futuro, para abrir un documento con la plantilla, escoge la misma en el botón de plantillas abajo a la izquierda.
 
