@@ -1,6 +1,6 @@
 Descarga y usa estas plantillas para siempre tener un área de trabajo en su [programa de dibujo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles) idéntico al área de trabajo de la Ignis. En adición, las plantillas ya tienen tres capas definidas: cortar, marcar y grabar. Si usas el mapping avanzado discutido [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape) (y la [extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)) en conjunto con estas plantillas puedes hacer el flujo de trabajo mucho más rápido. Nota que estas plantillas son especificas para cada programa, **no se pueden intercambiar**.
 
-[Plantilla de Inkscape (.svg)](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip)
+[Plantilla de Inkscape (.svg)](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip)
 
 [Plantilla de Illustrator (.ait)](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla-Illustrator.zip)
 
@@ -10,7 +10,7 @@ También puedes escoger estas plantillas para ser la plantillas predeterminada e
 
 ###Inkscape
 
-1, [Descarga](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip) la plantilla de y abre el archivo en Inkscape.
+1, [Descarga](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip) la plantilla de Inkscape y abre el archivo en Inkscape.
 
 2, En la barra de menús, escoge `Archivo<Guardar como...`.
 
