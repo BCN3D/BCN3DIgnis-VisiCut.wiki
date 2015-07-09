@@ -30,7 +30,7 @@ Cambia el nombre a uno fácil de organizar para el mapping luego.
 
 ![](http://gdurl.com/gyO8)
 
-4, En este punto, deberías tener un archivo en Inkscape idéntico a [esta plantilla](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip). Selecciona la capa apropiada para cada mapping y dibuja ahí. Por ejemplo si quieres cortar un circulo, primero selecciona la capa de `Cortar` y después dibuja el circulo.  Para grabar un rectángulo, selecciona la capa de `Grabar`.
+4, En este punto, deberías tener un archivo en Inkscape idéntico a [esta plantilla](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip). Selecciona la capa apropiada para cada mapping y dibuja ahí. Por ejemplo si quieres cortar un circulo, primero selecciona la capa de `Cortar` y después dibuja el circulo.  Para grabar un rectángulo, selecciona la capa de `Grabar`.
 
 ![](http://gdurl.com/SjPs)
 
