@@ -1,4 +1,4 @@
-Cualquier programa capaz de guardar sus archivos en [algún formato compatible](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles) funciona con VisiCut. Sin embargo, hay algunos programas recomendados que tienen beneficios sobre otros. Existen también plantillas con capas de mapping y el área de trabajo definidas [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator).
+_Cualquier programa capaz de guardar sus archivos en [algún formato compatible](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles) funciona con VisiCut. Sin embargo, hay algunos programas recomendados que tienen beneficios sobre otros. Existen también plantillas con capas de mapping y el área de trabajo definidas [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator)._
 
 ###Inkscape
 
