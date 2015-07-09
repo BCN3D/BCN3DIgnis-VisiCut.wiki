@@ -15,6 +15,7 @@
 
 ###Referencia
 * [Introducción a corte con láser](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser)
+* [Descargas](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Descargas)
 * [¿Qué materiales se pueden cortar, marcar o grabar?](https://github.com/BCN3D/BCN3D-VisiCut/wiki/%C2%BFQu%C3%A9-materiales-se-pueden-cortar,-marcar-o-grabar%3F)
 * [Archivos compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Archivos-compatibles)
 * [Programas compatibles](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles)
