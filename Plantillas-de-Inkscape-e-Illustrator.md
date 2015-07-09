@@ -18,6 +18,8 @@ También puedes escoger estas plantillas para ser la plantillas predeterminada e
 
 4, En el futuro, cuando abres Inkscape el documento nuevo se crea con esta plantilla.
 
+5, Usa la extensión [Lasercut Path](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) para enviar el archivo a VisiCut o guarda el archivo como .svg para abrir manualmente luego.
+
 ###Illustrator
 
 1, [Descarga](https://github.com/BCN3D/BCN3D-VisiCut/blob/Plantilla-Illustrator/plantilla_visicut.ait?raw=true) la plantilla de VisiCut para Illustrator.
