@@ -6,7 +6,7 @@ _También puedes [descargar e instalar la plantilla de Inkscape](https://github.
 
 1, [Descarga e instala](https://inkscape.org/es/descargas/) la última versión Inkscape en su ordenador.
 
-2, [Descarga](https://github.com/BCN3D/BCN3D-Inkscape/archive/master.zip) la extensión de `Lasercut Path` en su ordenador y abre la carpeta, deberías ver esta lista de archivos.
+2, [Descarga](https://github.com/BCN3D/BCN3D-VisiCut/archive/Lasercut-Path.zip) la extensión de `Lasercut Path` en su ordenador y abre la carpeta, deberías ver esta lista de archivos.
 
 ![](http://gdurl.com/WLNk)
 
