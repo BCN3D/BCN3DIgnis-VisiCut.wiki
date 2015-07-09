@@ -10,7 +10,7 @@ _También puedes [descargar e instalar la plantilla de Inkscape](https://github.
 
 ![](http://gdurl.com/WLNk)
 
-3, En su navegador de archivos de Windows, busque la dirección
+3, En su explorador de Windows, busque la dirección
 
 `C:\Users\(NOMBRE-DE-USUARIO)\AppData\Roaming\inkscape\extensions`.
 
