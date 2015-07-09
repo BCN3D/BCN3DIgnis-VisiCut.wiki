@@ -2,7 +2,7 @@ _Cualquier programa capaz de guardar sus archivos en [algún formato compatible]
 
 ###Inkscape
 
-[Este programa](https://inkscape.org/es/) gratis y open source funciona para dibujar gráficos vectoriales y es considerado entre los mejores para esto. Incluso la [extensión](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) de `Lasercut Path` permite cargar archivos directamente desde el programa a VisiCut. Se recomienda usar esta extensión sobre cualquier otro formato porque brinca el paso de exportación.
+[Este programa](https://inkscape.org/es/) gratis y open source funciona para dibujar gráficos vectoriales y es considerado entre los mejores para esto. Incluso la [extensión](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) de `Lasercut Path` permite cargar archivos directamente desde el programa a VisiCut. Se recomienda usar esta extensión sobre cualquier otro formato porque brinca el paso de exportación. Se recomienda también usar [la plantilla de VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator) para ahorrar tiempo.
 
 Además permite guardar archivos en SVG, EPS, DXF y cualquier otro formato compatible con VisiCut.
 
@@ -10,6 +10,6 @@ Además permite guardar archivos en SVG, EPS, DXF y cualquier otro formato compa
 
 ###Illustrator
 
-[Illustrator](http://www.adobe.com/es/products/illustrator.html) puede guardar archivos en todos los formatos compatible con VisiCut. Tiene más funciones, pero no es open source. Aprende a usar [la plantilla de VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator#illustrator) para ahorrar tiempo.
+[Illustrator](http://www.adobe.com/es/products/illustrator.html) puede guardar archivos en todos los formatos compatible con VisiCut. Tiene más funciones, pero no es open source. Aprende a usar [la plantilla de VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator) para ahorrar tiempo.
 
 ![](http://gdurl.com/TTt9)
