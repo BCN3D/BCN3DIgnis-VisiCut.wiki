@@ -1,8 +1,9 @@
 #[Inicio](https://github.com/BCN3D/BCN3D-VisiCut/wiki)
 
 ###Configurando su ordenador
-* [Instalando VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
+* [Instalando VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
 * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)
+* [VisiCut-BCN3D para Mac OS X](https://github.com/BCN3D/BCN3D-VisiCut/wiki/VisiCut-BCN3D-para-Mac-OS-X)
 * [Instalando la extensión de Inkscape (opcional)](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)
 
 ###Usando VisiCut
@@ -10,7 +11,7 @@
 * [Añadiendo materiales](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales)
 * [Configuraciones de mapping](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones-de-mapping)
 * [Configuraciones](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones)
-* [Usando Inkscape con VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#usando-lasercut-path)
+* [Usando Inkscape con VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#usando-lasercut-path)
 * [Creando capas de mapping con Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape)
 
 ###Referencia
