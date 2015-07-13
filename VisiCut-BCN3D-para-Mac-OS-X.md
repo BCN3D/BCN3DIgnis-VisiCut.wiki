@@ -1,4 +1,4 @@
-VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es idéntico y las instrucciones para Windows son iguales. Aquí se muestra como instalar la aplicación y cambiar las configuraciones de red.
+_VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es idéntico y las instrucciones para Windows son iguales. Aquí se muestra como instalar la aplicación y cambiar las configuraciones de red._
 
 ###Instalación
 
@@ -13,3 +13,5 @@ VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id�
 5, En la barra de menús, selecciona `Settings<Download Recommended Settings...`.
 
 6, Escoge `BCN3D IGNIS`
+
+###Cambiando las configuraciones de red
