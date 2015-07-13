@@ -1,4 +1,4 @@
-VisiCut-BCN3D está disponible para ordenadores Mac también.
+VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es idéntico y las instrucciones para Windows son iguales.
 
 ###Instalación
 
