@@ -17,7 +17,7 @@ También puedes buscar más información en el [wiki oficial de VisiCut](https:/
 * [Añadiendo materiales](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales)
 * [Configuraciones de mapping](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones-de-mapping)
 * [Configuraciones](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones)
-* [Usando Inkscape con VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#usando-lasercut-path)
+* [Usando Inkscape con VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape#usando-lasercut-path)
 * [Creando capas de mapping con Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Creando-capas-de-mapping-con-Inkscape)
 
 ###Referencia
