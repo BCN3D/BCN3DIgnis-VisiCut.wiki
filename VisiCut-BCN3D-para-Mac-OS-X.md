@@ -10,6 +10,6 @@ VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id�
 
 4, Abre VisiCut-BCN3D.
 
-5, En la barra de menús, selecciona `Settings<Download Recommended Settings...`
+5, En la barra de menús, selecciona `Settings<Download Recommended Settings...`.
 
 6, Escoge `BCN3D IGNIS`
