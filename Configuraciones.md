@@ -28,7 +28,7 @@ Usa esto para añadir, borrar o configurar los mappings básicos guardados en Vi
 
 ###Manage Lasercutters...
 
-Puedes ver y añadir las máquinas de corte con láser que están conectadas al ordenador.  Al [descargar la última configuración](https://github.com/BCN3D/BCN3DCut-Settings) de la Ignis, se añade la entrada para la misma.
+Puedes ver y añadir las máquinas de corte con láser que están conectadas al ordenador.  Al descargar [la última configuración](https://github.com/BCN3D/BCN3D-VisiCut/tree/Settings) de la Ignis, se añade la entrada para la misma.
 
 ![](http://gdurl.com/od6m)
 
