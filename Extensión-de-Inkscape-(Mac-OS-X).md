@@ -1,5 +1,7 @@
 _La extensión de [Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles#inkscape) de `Lasercut Path` (discutida [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)) permite enviar un archivo directamente desde Inkscape a VisiCut. Este opción se recomiende sobre cualquier otro formato de guardar archivos porque se evitan problemas de exportación. Lo que ves en Inkscape es exactamente lo que se abre en VisiCut._
 
+_También puedes [descargar la plantilla de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator) para acelerar el flujo de trabajo._
+
 ###Instalando Lasercut Path
 
 1, [Descarga e instala](https://inkscape.org/es/descargas/) la última versión Inkscape en su ordenador.
