@@ -1,4 +1,4 @@
-La Ignis, al igual que muchas otras cortadoras de láser, es flexible en términos de materiales que puede cortar, marcar o grabar. En muchos casos, después que el material no refleje el láser puede marcar o grabar. El corte tiende a estar limitado al grosor. Estas son reglas generales y es mucho más difícil determinar si se puede usar algún material con la Ignis.
+La Ignis, al igual que muchas otras cortadoras de láser, es flexible en términos de materiales que puede cortar, marcar o grabar. En general, mientras que el material no refleje el láser se puede marcar o grabar. El corte tiende a estar limitado al grosor. Estas son reglas generales y es mucho más difícil determinar si se puede usar algún material con la Ignis.
 
 Esta lista es la más actualizada de acuerdo a nuestras pruebas. Los valores para cortar, marcar y grabar están incluidos en la [biblioteca de materiales de BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones#download-recommended-settings).
 
