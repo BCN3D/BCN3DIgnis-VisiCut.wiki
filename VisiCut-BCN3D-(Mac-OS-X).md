@@ -36,4 +36,34 @@ _VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id
 
 ###Cambiando las configuraciones de red
 
-1,
+1, Abre las `Preferencias del sistema` de su Mac y escoge las preferencias de `Red`.
+
+![](http://gdurl.com/ZsbC)
+
+2, En el menú desplegable de `Ubicación`, seleccione `Editar ubicaciones...`.
+
+![](http://gdurl.com/hF4Z)
+
+![](http://gdurl.com/pyMj)
+
+3, Crea una nueva ubicación y acepta los cambios.
+
+![](http://gdurl.com/9Vqx)
+
+![](http://gdurl.com/tZ8t)
+
+4, Entre los servicios a la izquierda, seleccione `Ethernet`. Seleccione `Thunderbolt Bridge` si usas un convertidor de Thunderbolt a Ethernet.
+
+![](http://gdurl.com/knpy)
+
+5, En el menú desplegable de `Configurar IPv4` escoge `Manualmente` y entra la información que aparece abajo.
+
+![](http://gdurl.com/GMHg)
+
+![](http://gdurl.com/EcVi)
+
+![](http://gdurl.com/cXvD)
+
+6, Haz clic en el botón de `Aplicar` abajo a la derecha.
+
+![](http://gdurl.com/gq-F)
