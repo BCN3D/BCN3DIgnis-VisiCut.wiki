@@ -18,7 +18,7 @@ _VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id
 
 ![](http://gdurl.com/i1in)
 
-5, En la barra de menús, selecciona `Edit<Settings<Download Recommended Settings...`.
+5, En la barra de menús, selecciona `Edit<Settings<Download recommended settings...`.
 
 ![](http://gdurl.com/G54Q)
 
