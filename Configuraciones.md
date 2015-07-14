@@ -6,7 +6,7 @@ Todas las configuraciones para los materiales que están guardados en VisiCut se
 
 ###Import Settings...
 
-Usa esto para cargar configuraciones de materiales para la láser que estés usando. Las configuraciones más actualizadas de la Ignis se pueden descargar [aquí](https://github.com/BCN3D/BCN3D-VisiCut/tree/Settings) o en formato .vcsettings [aquí](https://github.com/BCN3D/BCN3DCut-Settings/blob/formato-.vcsettings/BCN3D_IGNIS.vcsettings?raw=true).
+Usa esto para cargar configuraciones de materiales para la láser que estés usando. Las configuraciones más actualizadas de la Ignis se pueden descargar [aquí](https://github.com/BCN3D/BCN3D-VisiCut/tree/Settings) o en formato .vcsettings [aquí](https://github.com/BCN3D/BCN3D-VisiCut/tree/VCSettings).
 
 ###Download Recommended Settings...
 
