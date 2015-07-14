@@ -12,7 +12,7 @@ _VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id
 
 ![](http://gdurl.com/VwJH)
 
-4, Abre VisiCut-BCN3D. Asegura escoger permitir conexiones de red entrantes.
+4, Abre VisiCut-BCN3D y permite conexiones de red entrantes.
 
 ![](http://gdurl.com/c3hE)
 
