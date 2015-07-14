@@ -6,17 +6,17 @@ _VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id
 
 2, Haz doble clic en el archivo .dmg que acabas de descargar.
 
-![](http://gdurl.com/BLsH)
+![](http://gdurl.com/ziKC)
 
 3, En la próxima ventana, arrastra el programa `VisiCut-BCN3D` a la carpeta de `Applications`.
 
-![](http://gdurl.com/VwJH)
+![](http://gdurl.com/lRAe)
 
 4, Abre VisiCut-BCN3D y permite conexiones de red entrantes.
 
 ![](http://gdurl.com/c3hE)
 
-![](http://gdurl.com/M9gn)
+![](http://gdurl.com/i1in)
 
 5, En la barra de menús, selecciona `Edit<Settings<Download Recommended Settings...`.
 
