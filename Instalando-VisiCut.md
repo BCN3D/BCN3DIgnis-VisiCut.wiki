@@ -1,4 +1,4 @@
-_Para poder utilizar la Ignis, es necesario descargar e instalar nuestra versión modificada de VisiCut. Nota que VisiCut **no es un programa para dibujar**, para esto deberías usar alguno de los [programas recomendados](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles). Estas instrucciones son para Windows, [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/VisiCut-BCN3D-para-Mac-OS-X) están las instrucciones para Mac OS X._
+_Para poder utilizar la Ignis, es necesario descargar e instalar nuestra versión modificada de VisiCut. Nota que VisiCut **no es un programa para dibujar**, para esto deberías usar alguno de los [programas recomendados](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles). Estas instrucciones son para Windows, [aquí](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-VisiCut-BCN3D-(Mac-OS-X)) están las instrucciones para Mac OS X._
 
 1, [Descarga](https://github.com/BCN3D/BCN3D-VisiCut/blob/master/VisiCut-BCN3D-1.7.exe?raw=true) la última versión del instalador de VisiCut-BCN3D para Windows.
 
