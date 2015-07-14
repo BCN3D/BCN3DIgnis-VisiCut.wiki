@@ -1,4 +1,4 @@
-_Antes de usar la Ignis, es necesario hacer la configuración de red correcta para que su ordenador se comunique correctamente. Antes de hacer esto, deberías [descargar e instalar VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut). Estas instrucciones son para Windows, en una Mac deberías seguir [estos](https://github.com/BCN3D/BCN3D-VisiCut/wiki/VisiCut-BCN3D-para-Mac-OS-X#cambiando-las-configuraciones-de-red) pasos._
+_Antes de usar la Ignis, es necesario hacer la configuración de red correcta para que su ordenador se comunique correctamente. Antes de hacer esto, deberías [descargar e instalar VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut). Estas instrucciones son para Windows, en una Mac deberías seguir [estos](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-VisiCut-BCN3D-(Mac-OS-X)#cambiando-las-configuraciones-de-red) pasos._
 
 1, En su ordenador, abra el `Panel de control` y haz clic en `Ver el estado y las tareas de red`.
 
