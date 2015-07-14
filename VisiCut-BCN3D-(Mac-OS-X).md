@@ -32,6 +32,8 @@ _VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id
 
 ![](http://gdurl.com/aTDG)
 
+8, Si no descargan correctamente, puede leer [Configuraciones](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Configuraciones).
+
 ###Cambiando las configuraciones de red
 
 1,
