@@ -4,7 +4,7 @@ Descarga y usa estas plantillas para siempre tener un área de trabajo en su [pr
 
 [Plantilla de Illustrator (.ait)](https://github.com/BCN3D/BCN3D-VisiCut/blob/Plantilla-Illustrator/plantilla_visicut.ait?raw=true)
 
-Para usar ambos de estas plantillas, simple abre cada una con el programa designado.
+Para usar ambas plantillas, simplemente abre cada una con el programa designado.
 
 También puedes escoger estas plantillas para ser la plantillas predeterminada en cada uno de los programas.
 
