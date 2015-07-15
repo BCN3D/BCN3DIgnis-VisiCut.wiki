@@ -4,26 +4,26 @@ _También puedes [descargar la plantilla de Inkscape](https://github.com/BCN3D/B
 
 ###Instalando Lasercut Path
 
-1, [Descarga e instala](https://inkscape.org/es/descargas/) la última versión Inkscape en su ordenador.
+(1) [Descarga e instala](https://inkscape.org/es/descargas/) la última versión Inkscape en su ordenador.
 
-2, Abre VisiCut-BCN3D y selecciona en la barra de menús `Extras<Install Inskcape-Extension...`.
+(2) Abre VisiCut-BCN3D y selecciona en la barra de menús `Extras<Install Inskcape-Extension...`.
 
 ![](http://gdurl.com/b1dl)
 
-3, En Inkscape, ya debería estar `Lasercut Path` entre las extensiones.
+(3) En Inkscape, ya debería estar `Lasercut Path` entre las extensiones.
 
 ###Usando Lasercut Path
 
-1, En Inkscape, abre o dibuja alguna imagen que deseas cortar, marcar o grabar.
+(1) En Inkscape, abre o dibuja alguna imagen que deseas cortar, marcar o grabar.
 
 ![](http://gdurl.com/nr7C)
 
-2, En la barra de menús, seleccione `Extensiones<Lasercut Path<Add to VisiCut`.
+(2) En la barra de menús, seleccione `Extensiones<Lasercut Path<Add to VisiCut`.
 
 ![](http://gdurl.com/7WQe)
 
-3, Ahora espera un segundo y pronto abre el mismo archivo en VisiCut.
+(3) Ahora espera un segundo y pronto abre el mismo archivo en VisiCut.
 
 ![](http://gdurl.com/eeuA)
 
-4, Ya está!
+(4) Ya está!
