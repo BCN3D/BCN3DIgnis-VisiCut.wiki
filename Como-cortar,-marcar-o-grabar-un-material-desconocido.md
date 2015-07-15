@@ -2,19 +2,19 @@ _Cuando uses la Ignis, es posible que las configuraciones de cortar, marcar o gr
 
 El corte ideal debería ser rápido sin quemar la plancha del material demasiado, pero al menos un poco de quemaduras es imposible evitar.
 
-1, Luego de [haber creado el listado del material nuevo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales) en VisiCut, asegura abrir algún archivo con el mapping apropiado que sirva de prueba.  Para esto, el archivo de ejemplo `block.svg` funciona bien.
+(1) Luego de [haber creado el listado del material nuevo](https://github.com/BCN3D/BCN3D-VisiCut/wiki/A%C3%B1adiendo-Materiales) en VisiCut, asegura abrir algún archivo con el mapping apropiado que sirva de prueba.  Para esto, el archivo de ejemplo `block.svg` funciona bien.
 
 ![](http://gdurl.com/80dQ)
 
 Es simplemente un cuadrado que permite hacer cortes de prueba rápidamente.
 
-2, Navega a la pestaña de `Laser Settings` y mira los valores de poder y velocidad.
+(2) Navega a la pestaña de `Laser Settings` y mira los valores de poder y velocidad.
 
 ![](http://gdurl.com/ceXW)
 
 ![](http://gdurl.com/c-bh)
 
-3, El resto del proceso depende de como el material responde a los cortes que tratas.
+(3) El resto del proceso depende de como el material responde a los cortes que tratas.
 
 * Si el láser no corta a través del material, sube el poder o baja la velocidad.
 
@@ -52,10 +52,10 @@ También es posible tener los dos problemas, donde produces el angulo en la supe
 
 Aquí, deberías bajar la potencia y la velocidad para llegar a un corte perfecto.
 
-4, Cambia los valores de acuerdo a los resultados de las pruebas y guarda la configuración.
+(4) Cambia los valores de acuerdo a los resultados de las pruebas y guarda la configuración.
 
 ![](http://gdurl.com/nzff)
 
 ![](http://gdurl.com/M4d2)
 
-5, Haz clic en `Execute` y prueba las configuraciones nuevas hasta llegar a una combinación ideal.
+(5) Haz clic en `Execute` y prueba las configuraciones nuevas hasta llegar a una combinación ideal.
