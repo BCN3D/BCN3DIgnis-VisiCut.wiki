@@ -6,7 +6,7 @@ _Los pasos (7)-(11) muestran como crear un mapping avanzado que lee las capas de
 
 ![](http://gdurl.com/AQdi)
 
-1, Abre Inkscape y crea un documento nuevo. En la izquierda arriba está la lista de capas en el documento. Si no aparece, oprima el botón de mostrar capas en la barra de la derecha. Se ve así: ![](http://gdurl.com/xbjC).
+(1) Abre Inkscape y crea un documento nuevo. En la izquierda arriba está la lista de capas en el documento. Si no aparece, oprima el botón de mostrar capas en la barra de la derecha. Se ve así: ![](http://gdurl.com/xbjC).
 
 ![](http://gdurl.com/Fvo3)
 
@@ -14,7 +14,7 @@ _Los pasos (7)-(11) muestran como crear un mapping avanzado que lee las capas de
 
 ![](http://gdurl.com/7BE6)
 
-2, Puedes cambiar el nombre de la capa haciendo doble clic en el nombre.
+(2) Puedes cambiar el nombre de la capa haciendo doble clic en el nombre.
 
 ![](http://gdurl.com/lq99)
 
@@ -22,7 +22,7 @@ _Los pasos (7)-(11) muestran como crear un mapping avanzado que lee las capas de
 
 Cambia el nombre a uno fácil de organizar para el mapping luego.
 
-3, En la barra de menús, selecciona `Capa<Añadir capa...` y crea más capas para los diferentes tipos de mapping.
+(3) En la barra de menús, selecciona `Capa<Añadir capa...` y crea más capas para los diferentes tipos de mapping.
 
 ![](http://gdurl.com/PmwH)
 
@@ -30,7 +30,7 @@ Cambia el nombre a uno fácil de organizar para el mapping luego.
 
 ![](http://gdurl.com/gyO8)
 
-4, En este punto, deberías tener un archivo en Inkscape idéntico a [esta plantilla](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip). Selecciona la capa apropiada para cada mapping y dibuja ahí. Por ejemplo si quieres cortar un circulo, primero selecciona la capa de `Cortar` y después dibuja el circulo.  Para grabar un rectángulo, selecciona la capa de `Grabar`.
+(4) En este punto, deberías tener un archivo en Inkscape idéntico a [esta plantilla](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip). Selecciona la capa apropiada para cada mapping y dibuja ahí. Por ejemplo si quieres cortar un circulo, primero selecciona la capa de `Cortar` y después dibuja el circulo.  Para grabar un rectángulo, selecciona la capa de `Grabar`.
 
 ![](http://gdurl.com/SjPs)
 
