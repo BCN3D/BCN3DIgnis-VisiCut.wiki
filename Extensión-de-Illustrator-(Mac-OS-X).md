@@ -14,18 +14,22 @@ _También puedes [descargar la plantilla de Illustrator](https://github.com/BCN3
 
 ###Usando OpenWithVisiCut
 
-(1) En Inkscape, abre o dibuje alguna imagen que deseas cortar, marcar o grabar.
+(1) En Illustrator, abre o dibuje alguna imagen que deseas cortar, marcar o grabar.
 
-![](http://gdurl.com/nr7C)
+![](http://gdurl.com/BXfg)
 
-(2) En la barra de menús, seleccione `Extensiones<Lasercut Path<Add to VisiCut`.
+(2) Asegura tener todo lo que se va a cortar, marcar o grabar seleccionado dentro de Illustrator. Lo que no esta seleccionado no se va a llevar a VisiCut.
 
-![](http://gdurl.com/7WQe)
+![](http://gdurl.com/qGHQ)
+
+(3) En la barra de menús, seleccione `Archivo<Secuencias de comandos<OpenWithVisiCut`.
+
+![](http://gdurl.com/RDP2)
 
 (3) Ahora espera un segundo y pronto abre el mismo archivo en VisiCut.
 
-![](http://gdurl.com/eeuA)
+![](http://gdurl.com/G6_E)
 
 (4) Ya está!
 
-_Aprende a usar [la plantilla de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator) para VisiCut-BCN3D y puedes acelerar el flujo de trabajo._
+_Aprende a usar [la plantilla de Illustrator](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator) para VisiCut-BCN3D y puedes acelerar el flujo de trabajo._
