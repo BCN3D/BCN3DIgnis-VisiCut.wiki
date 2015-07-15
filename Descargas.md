@@ -4,7 +4,7 @@ Aquí están todos los enlaces para descargar los programas, extensiones y todo 
 
 [Windows](https://github.com/BCN3D/BCN3D-VisiCut/blob/master/VisiCut-BCN3D-1.7.exe?raw=true)
 
-[Mac OS X](https://github.com/BCN3D/BCN3DIgnis-VisiCut/blob/Mac-OS-X/VisiCut-BCN3D-1.7bOSX.dmg?raw=true)
+[Mac OS X](https://github.com/BCN3D/BCN3DIgnis-VisiCut/blob/Mac-OS-X/VisiCut-BCN3D-1.7cOSX.dmg?raw=true)
 
 ###Configuraciones
 
