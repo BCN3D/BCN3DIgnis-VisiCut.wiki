@@ -8,7 +8,7 @@ _También puedes [descargar la plantilla de Illustrator](https://github.com/BCN3
 
 (2) Abre VisiCut-BCN3D y seleccione en la barra de menús `Extras<Install Illustrator-Extension...`.
 
-![](http://gdurl.com/b1dl)
+![](http://gdurl.com/DXug)
 
 (3) En Illustrator, ya debería estar `OpenWithVisiCut` bajo las `Secuencias de comandos`.
 
