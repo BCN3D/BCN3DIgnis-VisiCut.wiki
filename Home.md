@@ -7,7 +7,7 @@ Para una explicación básica de las funciones de una máquina de corte con lase
 También puedes buscar más información en el [wiki oficial de VisiCut](https://github.com/t-oster/VisiCut/wiki).
 
 ###Configurando su ordenador (EMPIEZA AQUÍ)
-* [Instalando VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut)
+* [Instalando VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut-BCN3D)
 * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)
 * [Instalando la extensión de Inkscape (opcional)](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)
 * Mac OS X
