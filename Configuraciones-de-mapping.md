@@ -1,20 +1,20 @@
 ##DPI
 
-Para información sobre qué es el DPI, lee la [introducción a grabado](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser#grabar). El DPI se puede cambiar para cortar o marcar pero en la gran mayoría de los casos no es necesario.
+_Para información sobre qué es el DPI, lee la [introducción a grabado](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Introducci%C3%B3n-a-corte-con-l%C3%A1ser#grabar). El DPI se puede cambiar para cortar o marcar pero en la gran mayoría de los casos no es necesario._
 
-Para cambiar el DPI de un grabado siga estas instrucciones:
+Para cambiar el DPI de un grabado sigue estas instrucciones:
 
-1, Después de seleccionar `engrave everything` para el mapping, haz clic en el botón de configuración.
+(1) Después de seleccionar `engrave everything` para el mapping, haz clic en el botón de configuración.
 
 ![](http://gdurl.com/T0pl)
 
-2, El valor predeterminado de VisiCut es 200. Selecciona el valor nuevo deseado del menú desplegable y guarda el cambio.
+(2) El valor predeterminado de VisiCut es 200. Selecciona el valor nuevo del menú desplegable y guarda el cambio.
 
 ![](http://gdurl.com/aTNo)
 
 ![](http://gdurl.com/cyVV)
 
-3, Ya esta listo el archivo para mandar a la Ignis.  En VisiCut se puede ver la diferencia de resolución en la vista previa pero no es tan clara. En realidad, la diferencia es mucho más obvia.
+(3) Ya esta listo el archivo para mandar a la Ignis.  En VisiCut se puede ver la diferencia de resolución en la vista previa pero no es tan clara. En realidad, la diferencia entre los resultados grabados es mucha más obvia.
 
 200:
 
