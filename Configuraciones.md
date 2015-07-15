@@ -2,7 +2,7 @@ Cambia las configuraciones de VisiCut en `Edit<Settings`.
 
 ![](http://gdurl.com/mSzV)
 
-Todas las configuraciones para los materiales que están guardados en VisiCut se almacenan en una biblioteca en archivo de formato `.vcsettings`. Este archivo se puede exportar de VisiCut para compartir con otros ordenadores. En adición BCN3D-VisiCut está modificado para descargar [la versión más actualizada de la biblioteca](https://github.com/BCN3D/BCN3D-VisiCut/tree/Settings) sencillamente. Esta biblioteca es actualizada de acuerdo a pruebas con la Ignis a la medida que se añaden materiales y mappings nuevos.
+Todas las configuraciones para los materiales que están guardados en VisiCut se almacenan en una biblioteca en archivo de formato `.vcsettings`. Este archivo se puede exportar de VisiCut para compartir con otros ordenadores. En adición BCN3D-VisiCut está modificado para descargar [la versión más actualizada de la biblioteca](https://github.com/BCN3D/BCN3D-VisiCut/tree/Settings). Esta biblioteca es actualizada de acuerdo a pruebas con la Ignis a la medida que se añaden materiales y mappings nuevos.
 
 ###Import Settings...
 
