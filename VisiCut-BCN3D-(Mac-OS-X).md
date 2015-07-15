@@ -67,3 +67,7 @@ _VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id
 (6) Haz clic en el botón de `Aplicar` abajo a la derecha.
 
 ![](http://gdurl.com/gq-F)
+
+(7) Su Mac ya esta configurada para uso con una Ignis!
+
+_Ahora, aprende a [navegar VisiCut](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Navegando-VisiCut) o encuentra un [programa compatible](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Programas-compatibles) para acompañarlo._
