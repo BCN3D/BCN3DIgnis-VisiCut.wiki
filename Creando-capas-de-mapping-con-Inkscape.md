@@ -30,11 +30,11 @@ Cambia el nombre a uno fácil de organizar para el mapping luego.
 
 ![](http://gdurl.com/gyO8)
 
-(4) En este punto, deberías tener un archivo en Inkscape idéntico a [esta plantilla](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip). Selecciona la capa apropiada para cada mapping y dibuja ahí. Por ejemplo si quieres cortar un circulo, primero selecciona la capa de `Cortar` y después dibuja el circulo.  Para grabar un rectángulo, selecciona la capa de `Grabar`.
+(4) En este punto, deberías tener un archivo en Inkscape idéntico a [esta plantilla](https://github.com/BCN3D/BCN3D-VisiCut/archive/Plantilla-Inkscape.zip). Selecciona la capa apropiada para cada mapping y dibuja ahí. Por ejemplo si quieres cortar un círculo, primero selecciona la capa de `Cortar` y después dibuja el circulo.  Para grabar un rectángulo, selecciona la capa de `Grabar`.
 
 ![](http://gdurl.com/SjPs)
 
-(5) Exporta el trabajo a VisiCut usando la extensión de Lasercut Path. Si no sabes hacer esto, lee [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) o sencillamente guarda su trabajo en formato .svg y ábrelo en VisiCut manualmente.
+(5) Exporta el trabajo a VisiCut usando la extensión de Lasercut Path. Si no sabes hacer esto, lee [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) o sencillamente guarde su trabajo en formato .svg y ábrelo en VisiCut manualmente.
 
 (6) Ahora, nos cambiamos a VisiCut y deberías ver esto.
 
