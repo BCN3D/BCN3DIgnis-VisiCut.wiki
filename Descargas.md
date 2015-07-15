@@ -8,7 +8,7 @@ Aquí están todos los enlaces para descargar los programas, extensiones y todo 
 
 ###Configuraciones
 
-[Configuraciones para Ignis](https://github.com/BCN3D/BCN3DCut-Settings/archive/formato-.vcsettings.zip)
+[Configuraciones para Ignis](https://github.com/BCN3D/BCN3DIgnis-VisiCut/archive/Settings.zip)
 
 [Configuraciones para Ignis (.vcsettings)](https://github.com/BCN3D/BCN3DCut-Settings/blob/formato-.vcsettings/BCN3D_IGNIS.vcsettings?raw=true)
 
