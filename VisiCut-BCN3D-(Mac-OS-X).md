@@ -2,7 +2,7 @@ _VisiCut-BCN3D está disponible para ordenadores Mac también. El programa es id
 
 ###Instalación
 
-(1) [Descarga](https://github.com/BCN3D/BCN3D-VisiCut/blob/Mac-OS-X/VisiCut-BCN3D-1.7aOSX.dmg?raw=true) la última versión de VisiCut-BCN3D para Mac OS X.
+(1) [Descarga](https://github.com/BCN3D/BCN3DIgnis-VisiCut/blob/Mac-OS-X/VisiCut-BCN3D-1.7bOSX.dmg?raw=true) la última versión de VisiCut-BCN3D para Mac OS X.
 
 (2) Haz doble clic en el archivo .dmg que acabas de descargar.
 
