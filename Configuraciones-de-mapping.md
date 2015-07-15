@@ -38,16 +38,16 @@ Se vea así:
 
 ![](http://gdurl.com/XOb5)
 
-Para arreglar esto, haz clic en el botón de configuración de mapping.
+(1) Para arreglar esto, haz clic en el botón de configuración de mapping.
 
 ![](http://gdurl.com/Xz9S)
 
-Si la opción de `Use outline` está marcada, cámbiala y luego oprima `Save`.
+(2) Si la opción de `Use outline` está marcada, cámbiala y luego oprima `Save`.
 
 ![](http://gdurl.com/Xb1P)
 
 ![](http://gdurl.com/jgDE)
 
-Por fin, el archivo se debería ver así:
+(3) Por fin, el archivo se debería ver así:
 
 ![](http://gdurl.com/FBly)
