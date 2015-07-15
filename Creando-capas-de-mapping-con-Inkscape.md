@@ -34,34 +34,34 @@ Cambia el nombre a uno fácil de organizar para el mapping luego.
 
 ![](http://gdurl.com/SjPs)
 
-5, Exporta el trabajo a VisiCut usando la extensión de Lasercut Path. Si no sabes hacer esto, lee [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) o sencillamente guarda su trabajo en formato .svg y ábrelo en VisiCut manualmente.
+(5) Exporta el trabajo a VisiCut usando la extensión de Lasercut Path. Si no sabes hacer esto, lee [como instalar y usar la extensión de Inkscape](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape) o sencillamente guarda su trabajo en formato .svg y ábrelo en VisiCut manualmente.
 
-6, Ahora, nos cambiamos a VisiCut y deberías ver esto.
+(6) Ahora, nos cambiamos a VisiCut y deberías ver esto.
 
 ![](http://gdurl.com/20-4)
 
-7, En el menú desplegable de mapping, selecciona `Advanced mapping...`.
+(7) En el menú desplegable de mapping, selecciona `Advanced mapping...`.
 
 ![](http://gdurl.com/ZoGP)
 
 ![](http://gdurl.com/PWgT)
 
-8, Haz doble clic en el botón de `Everything`. En la proxima ventana, navega a `Everything<WHERE Group/Layer` y selecciona la primera de las tres capas. Si encuentras un error donde VisiCut no te reconoce las capas, trata usando la [plantilla .svg](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip) con los mismos dibujos. 
+(8) Haz doble clic en el botón de `Everything`. En la proxima ventana, navega a `Everything<WHERE Group/Layer` y selecciona la primera de las tres capas. Si encuentras un error donde VisiCut no te reconoce las capas, trata usando la [plantilla .svg](https://github.com/BCN3D/BCN3D-Inkscape/archive/Plantilla.zip) con los mismos dibujos. 
 
 ![](http://gdurl.com/TmG3)
 
 ![](http://gdurl.com/Qo1f)
 
-9, En el menú desplegable bajo `Profile`, selecciona la opción correcta para la capa. Por ejemplo, en la capa de `Cortar`, selecciona `Cut`.
+(9) En el menú desplegable bajo `Profile`, selecciona la opción correcta para la capa. Por ejemplo, en la capa de `Cortar`, selecciona `Cut`.
 
 ![](http://gdurl.com/HPEV)
 
-10, Repite esto con las otras dos capas hasta que se vea así.
+(10) Repite esto con las otras dos capas hasta que se vea así.
 
 ![](http://gdurl.com/dzo6)
 
-11, Guarda el mapping con el botón de abajo a la derecha y en el futuro estará junto a los otros `Saved mapping`.
+(11) Guarda el mapping con el botón de abajo a la derecha y en el futuro estará junto a los otros `Saved mapping`.
 
 ![](http://gdurl.com/gAge)
 
-12, Ya está listo para enviar a la Ignis, ejecuta el archivo!
+(12) Ya está listo para enviar a la Ignis, ejecuta el archivo!
