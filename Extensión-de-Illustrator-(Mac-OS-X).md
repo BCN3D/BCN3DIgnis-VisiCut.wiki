@@ -26,10 +26,10 @@ _También puedes [descargar la plantilla de Illustrator](https://github.com/BCN3
 
 ![](http://gdurl.com/RDP2)
 
-(3) Ahora espera un segundo y pronto abre el mismo archivo en VisiCut.
+(4) Ahora espera un segundo y pronto abre el mismo archivo en VisiCut.
 
 ![](http://gdurl.com/G6_E)
 
-(4) Ya está!
+(5) Ya está!
 
 _Aprende a usar [la plantilla de Illustrator](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Plantillas-de-Inkscape-e-Illustrator) para VisiCut-BCN3D y puedes acelerar el flujo de trabajo._
