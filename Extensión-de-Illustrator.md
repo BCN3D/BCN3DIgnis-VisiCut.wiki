@@ -6,9 +6,7 @@ _También puedes [descargar la plantilla de Illustrator](https://github.com/BCN3
 
 (1) [Descarga e instala](http://www.adobe.com/es/products/illustrator.html) la última versión de Illustrator en su ordenador.
 
-(2) Descarga la extensión de Illustrator [aquí](https://github.com/BCN3D/BCN3DIgnis-VisiCut/archive/OpenWithVisiCut(illustrator).zip).
-
-![](http://gdurl.com/DXug)
+(2) Descarga la extensión de Illustrator para VisiCut [aquí](https://github.com/BCN3D/BCN3DIgnis-VisiCut/archive/OpenWithVisiCut(illustrator).zip).
 
 (3) En Illustrator, ya debería estar `OpenWithVisiCut` bajo las `Secuencias de comandos`.
 
