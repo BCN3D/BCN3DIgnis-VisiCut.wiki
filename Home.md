@@ -10,6 +10,7 @@ También puedes buscar más información en el [wiki oficial de VisiCut](https:/
 * [Instalando VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-Visicut-BCN3D)
 * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Cambiando-la-configuraci%C3%B3n-de-red)
 * [Instalando la extensión de Inkscape (opcional)](https://github.com/BCN3D/BCN3D-VisiCut/wiki/Instalando-y-usando-la-extensi%C3%B3n-de-Inkscape)
+* [Instalando la extensión de Illustrator (opcional)](https://github.com/BCN3D/BCN3DIgnis-VisiCut/wiki/Extensi%C3%B3n-de-Illustrator)
 * Mac OS X
      * [Instalando VisiCut-BCN3D](https://github.com/BCN3D/BCN3D-VisiCut/wiki/VisiCut-BCN3D-(Mac-OS-X))
      * [Cambiando la configuración de red](https://github.com/BCN3D/BCN3D-VisiCut/wiki/VisiCut-BCN3D-(Mac-OS-X)#cambiando-las-configuraciones-de-red)
